@@ -8,7 +8,7 @@ const TELEGRAM_BOT_TOKEN = process.env.TELEGRAM_BOT_TOKEN;
 const TELEGRAM_CHAT_ID = process.env.TELEGRAM_CHAT_ID;
 
 
-const POSITION_THRESHOLD = 100000;  // Notify if trade value > $50,000 USD
+const POSITION_THRESHOLD = 250000;  // Notify if trade value > $50,000 USD
 const COINS_TO_WATCH = ['BTC', 'ETH', 'SOL', 'HYPE', 'PURR', 'XRP', 'DOGE'];
 
 
